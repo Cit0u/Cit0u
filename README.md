@@ -154,7 +154,11 @@ const cit0u = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cit0u&bg_color=0d1117&color=00d4ff&line=6a00f4&point=ffffff&area=true&area_color=6a00f4&hide_border=true&custom_title=Contribuições%20recentes" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cit0u/Cit0u/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cit0u/Cit0u/output/snake.svg" />
+    <img width="100%" alt="cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Cit0u/Cit0u/output/snake-dark.svg" />
+  </picture>
 </p>
 
 ---
@@ -162,7 +166,7 @@ const cit0u = {
 ## 🏆 Troféus
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Cit0u&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=Cit0u&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
 
 ---
